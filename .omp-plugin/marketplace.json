@@ -16,7 +16,7 @@
         "repo": "nszceta/omp-watchdog"
       },
       "repository": "https://github.com/nszceta/omp-watchdog",
-      "license": "MIT"
+      "license": "GPL-3.0-or-later"
     }
   ]
 }
